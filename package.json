@@ -1,0 +1,13 @@
+{
+  "name": "csv-filter",
+  "version": "1.0.0",
+  "description": "Simple CSV filter script",
+  "main": "filter-csv.js",
+  "scripts": {
+    "filter": "node filter-csv.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0",
+    "csv-writer": "^1.6.0"
+  }
+}
